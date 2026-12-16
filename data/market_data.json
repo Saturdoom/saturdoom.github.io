@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:53:24+00:00",
+  "generated_at": "2026-12-16T10:14:21+00:00",
   "daily": [
     {
       "date": "2026-01-02",
@@ -1915,22 +1915,30 @@
     },
     {
       "date": "2026-12-15",
-      "energy": 57.37,
-      "tech": 154.02,
-      "brent": 81.55,
-      "wti": 75.87,
-      "usd": 105.87
+      "energy": null,
+      "tech": null,
+      "brent": 83.17,
+      "wti": 76.08,
+      "usd": null
+    },
+    {
+      "date": "2026-12-16",
+      "energy": null,
+      "tech": null,
+      "brent": 82.33,
+      "wti": 76.46,
+      "usd": 106.21
     }
   ],
   "weeks": [
     {
       "date": "2026-12-14",
       "scan": "12-19",
-      "energy": -2.47,
-      "tech": -1.31,
-      "brent_w": -3.8,
-      "wti_w": -1.72,
-      "usd_w": 0.34
+      "energy": -0.92,
+      "tech": -1.85,
+      "brent_w": -2.88,
+      "wti_w": -0.96,
+      "usd_w": 0.66
     },
     {
       "date": "2026-12-07",
